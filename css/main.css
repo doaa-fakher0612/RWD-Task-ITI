@@ -1,0 +1,288 @@
+@import url("satoshi.css");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Satoshi-Regular";
+}
+@font-face {
+  font-family: "integralcf-bold";
+  src: url("../fonts/Fontspring-DEMO-integralcf-bold.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+#discount {
+  background-color: #000000;
+  padding: 16px 8px;
+  color: white;
+  font-size: 12px;
+  text-align: center;
+}
+
+#discount p a {
+  color: white;
+}
+
+nav {
+  display: flex;
+  padding: 16px 8px;
+  align-items: center;
+  justify-content: space-between;
+}
+#menu {
+  width: 24px;
+  height: 24px;
+}
+#menu img {
+  width: 100%;
+}
+.right-nav {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+#logo {
+  font-family: "integralcf-bold";
+  font-size: 25.2px;
+}
+nav ul {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  list-style: none;
+}
+.nav-icon {
+  display: inline-block;
+  width: 24px;
+  height: 24px;
+}
+.nav-icon img {
+  width: 100%;
+}
+.nav-menu {
+    display: none;
+}
+#search{
+    display: none;
+}
+.landing {
+  background-color: #f2f0f1;
+  display: flex;
+  flex-direction: column;
+}
+
+.data-landing {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 15px;
+  padding: 16px 8px;
+  
+}
+.data-landing h1 {
+  font-size: 36px;
+  font-family: "integralcf-bold";
+}
+.data-landing p {
+  font-size: 14px;
+  color: #00000099;
+}
+.shop-btn{
+  color: white;
+  background-color: #000000;
+  padding: 16px 8px;
+  width: 100%;
+  height: 52px;
+  border-radius: 62px;
+  cursor: pointer;
+  border: none;
+}
+.shop-btn:hover{
+    background-color: #00000099;
+   
+}
+#numbers {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+}
+.row-num {
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+.three {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+.num h5 {
+  font-size: 24px;
+  font-family: "Satoshi-Bold";
+  
+}
+.num p {
+  font-size: 12px;
+  color: #00000099;
+}
+.mainImg{
+    width:372px ;
+    height: 448px;
+}
+.mainImg img{
+    width: 100%;
+    height: 100%;
+}
+
+#brands{
+    background-color: #000000;
+    color: white;
+    padding: 16px 8px;
+}
+#brands ul{
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+gap: 20px;
+list-style: none;
+justify-content: center;
+align-items: center;
+}
+#brands ul li{
+    width: 100px;
+    height: 25px;
+}
+#brands ul li img{
+    width: 100%;
+    height: 100%;
+}
+#newArrivals {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 16px 8px;
+}
+#newArrivals h3{
+    color: #000;
+    font-family: "integralcf-bold";
+    font-size: 32px;
+    padding: 30px 15px ;
+}
+#products{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    padding: 16px 8px;
+}
+#products .card{
+    background-color: #F0EEED;
+    border-radius: 15px;
+    padding: 8px;
+}
+.card .img-container{
+    width: 160px;
+    height: 180px;
+    padding: 16px 8px;
+}
+.card .img-container img{
+    width: 100%;
+    height: 100%;
+
+}
+.rate{
+    display: flex;
+    gap: 10px;
+}
+.star{
+    width: 15px;
+    height: 15px;
+}
+.half-star{
+    width: 9px;
+    height: 16px;
+}
+.price{
+    color: #000000;
+    font-size: 20px;
+    font-family: "Satoshi-Bold";
+}
+.view-btn{
+    border: 1px solid gray;
+    color: black;
+    background-color: white;
+     cursor: pointer;
+    width: 218px;
+    height: 50px;
+    border-radius: 60px;
+}
+.view-btn:hover{
+    background-color: black;
+    color: white;
+}
+
+
+@media (min-width: 768px){
+    #discount{
+        font-size: 14px;
+    }
+
+    #menu , .mag{
+        display: none;
+    }
+.landing {
+  flex-direction: row;
+}
+#products{
+        grid-template-columns: repeat(4, 1fr);
+}
+.shop-btn{
+    width: 210px;
+    height: 52px;
+
+}
+
+#numbers {
+  display: flex;
+  flex-direction: row;
+}
+.mainImg{
+    width:1440px ;
+    height: 663px;
+}
+#brands ul{
+justify-content: space-around;
+}
+.card .img-container{
+    width: 295px;
+    height: 299px;
+    padding: 16px 8px;
+}
+
+.nav-menu{
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+
+}
+
+#search{
+    width: 577px;
+    height: 48px;
+    background-color: #F0F0F0;
+    border-radius: 62px;
+    border: none;
+    padding: 16px 8px;
+}
+}
